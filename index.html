@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SPIN WIN – Online Crypto Casino &amp; Gaming</title>
+    <meta name="description"
+        content="SPIN WIN – The ultimate online crypto casino. Sign up and receive $300 + 30 Free Spins. Play Live Events, Crash, Roulette, Slots, and Live Dealer games!" />
+
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Swiper CSS CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Custom indextest.css -->
+    <link rel="stylesheet" href="css/indextest.css" />
+</head>
+
+<body>
+
+    <!-- ============================================================
+      NAVBAR
+    ============================================================ -->
+    <header>
+        <nav class="sw-navbar">
+            <!-- Mobile Toggler -->
+            <button class="sw-hamburger" id="hamburger-toggle" aria-label="Toggle Navigation">
+                ☰
+            </button>
+
+            <!-- Logo -->
+            <a href="#" class="sw-logo">
+                🎰 SPIN<span>WIN</span>
+            </a>
+
+            <!-- Navigation Tabs -->
+            <div class="sw-navtabs">
+                <button class="sw-navtab active" id="tab-casino">🎲 Casino</button>
+                <button class="sw-navtab" id="tab-sport">⚽ Sport</button>
+                <button class="sw-navtab" id="tab-live">📡 Live</button>
+                <button class="sw-navtab" id="tab-originals">⚡ Originals</button>
+                <button class="sw-navtab" id="tab-fav">❤️ Favorites</button>
+            </div>
+
+            <!-- User Actions / Balance / Login / Register -->
+            <div class="sw-navbtns">
+                <div class="nav-balance d-none d-sm-flex align-items-center gap-2">
+                    <span>💰</span>
+                    <span class="balance-amount">0.00 BTC</span>
+                </div>
+                <button class="btn-sw-login" id="btn-login">Log In</button>
+                <button class="btn-sw-signup" id="btn-signup">Sign Up</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ============================================================
+      MAIN LAYOUT
+    ============================================================ -->
+    <div class="sw-wrapper">
+
+        <!-- SIDEBAR -->
+        <aside class="sw-sidebar" id="sw-sidebar">
+            <button class="sw-sidebar-item active" id="sb-home">
+                <span class="sb-icon">🏠</span>
+                <span>Home</span>
+            </button>
+            <button class="sw-sidebar-item" id="sb-casino">
+                <span class="sb-icon">🎰</span>
+                <span>Casino</span>
+            </button>
+            <button class="sw-sidebar-item" id="sb-sport">
+                <span class="sb-icon">⚽</span>
+                <span>Sport</span>
+            </button>
+            <button class="sw-sidebar-item" id="sb-crash">
+                <span class="sb-icon">🚀</span>
+                <span>Crash</span>
+            </button>
+            <button class="sw-sidebar-item" id="sb-plinko">
+                <span class="sb-icon">🎯</span>
+                <span>Plinko</span>
+            </button>
+            <div class="sw-sidebar-divider"></div>
+            <button class="sw-sidebar-item" id="sb-promo">
+                <span class="sb-icon">🎁</span>
+                <span>Promos</span>
+            </button>
+            <button class="sw-sidebar-item" id="sb-vip">
+                <span class="sb-icon">👑</span>
+                <span>VIP Club</span>
+            </button>
+            <button class="sw-sidebar-item" id="sb-affiliate">
+                <span class="sb-icon">🤝</span>
+                <span>Affiliate</span>
+            </button>
+            <div class="sw-sidebar-divider"></div>
+            <button class="sw-sidebar-item" id="sb-wallet">
+                <span class="sb-icon">💳</span>
+                <span>Wallet</span>
+            </button>
+            <button class="sw-sidebar-item" id="sb-chat">
+                <span class="sb-icon">💬</span>
+                <span>Chat</span>
+            </button>
+        </aside>
+
+        <!-- MAIN CONTENT AREA -->
+        <main class="sw-main" id="sw-main">
+
+            <!-- 1. Laptop HERO SWIPER SECTION -->
+            <section class="sw-hero d-none d-lg-block">
+                <div class="swiper hero-swiper">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1: Welcome Bonus (Mascot Parrot) -->
+                        <div class="swiper-slide sw-hero-slide">
+                            <div class="sw-hero-content">
+                                <span class="sw-hero-badge">🔥 Welcome Bonus</span>
+                                <h1 class="sw-hero-title">SIGN UP AND<br>RECEIVE <span class="g">$300</span> AND <span
+                                        class="y">30 FS</span></h1>
+                                <p class="sw-hero-sub">Register now, deposit with crypto, and claim your instant reward
+                                    packages!</p>
+                                <div class="sw-hero-btns">
+                                    <button class="btn-hero-p">Claim Bonus</button>
+                                    <button class="btn-hero-s">Learn More</button>
+                                </div>
+                            </div>
+                            <img src="img/hero_parrot.png" class="sw-hero-img" alt="SpinWin Mascot" />
+                        </div>
+                        <!-- Slide 2: Live Sportsbook (Dealer) -->
+                        <div class="swiper-slide sw-hero-slide s2">
+                            <div class="sw-hero-content">
+                                <span class="sw-hero-badge">⚽ Live Sportsbook</span>
+                                <h1 class="sw-hero-title">LUCKY 6 &amp;<br><span class="g">LIVE SPORTS</span> ODDS</h1>
+                                <p class="sw-hero-sub">Bet on live matches with top industry multipliers and instant
+                                    cashouts.</p>
+                                <div class="sw-hero-btns">
+                                    <button class="btn-hero-p">Bet Live</button>
+                                    <button class="btn-hero-s">Matches</button>
+                                </div>
+                            </div>
+                            <img src="img/bn2.png" class="sw-hero-img" alt="Live Dealer" />
+                        </div>
+                        <!-- Slide 3: Original Games -->
+                        <div class="swiper-slide sw-hero-slide s3">
+                            <div class="sw-hero-content">
+                                <span class="sw-hero-badge">⚡ Provably Fair Originals</span>
+                                <h1 class="sw-hero-title">CRASH, MINES<br>&amp; <span class="y">PLINKO</span> GAMES</h1>
+                                <p class="sw-hero-sub">Try our in-house custom games built on cryptographic algorithms.
+                                </p>
+                                <div class="sw-hero-btns">
+                                    <button class="btn-hero-p gold">Play Originals</button>
+                                    <button class="btn-hero-s">Fairness API</button>
+                                </div>
+                            </div>
+                            <img src="img/bn3.png" class="sw-hero-img" alt="Coins" />
+                        </div>
+                        <!-- Slide 4: Welcome Bonus (Mascot Parrot - Duplicate) -->
+                        <div class="swiper-slide sw-hero-slide">
+                            <div class="sw-hero-content">
+                                <span class="sw-hero-badge">🔥 Welcome Bonus</span>
+                                <h1 class="sw-hero-title">SIGN UP AND<br>RECEIVE <span class="g">$300</span> AND <span
+                                        class="y">30 FS</span></h1>
+                                <p class="sw-hero-sub">Register now, deposit with crypto, and claim your instant reward
+                                    packages!</p>
+                                <div class="sw-hero-btns">
+                                    <button class="btn-hero-p">Claim Bonus</button>
+                                    <button class="btn-hero-s">Learn More</button>
+                                </div>
+                            </div>
+                            <img src="img/bn1.png" class="sw-hero-img" alt="SpinWin Mascot" />
+                        </div>
+                        <!-- Slide 5: Live Sportsbook (Dealer - Duplicate) -->
+                        <div class="swiper-slide sw-hero-slide s2">
+                            <div class="sw-hero-content">
+                                <span class="sw-hero-badge">⚽ Live Sportsbook</span>
+                                <h1 class="sw-hero-title">LUCKY 6 &amp;<br><span class="g">LIVE SPORTS</span> ODDS</h1>
+                                <p class="sw-hero-sub">Bet on live matches with top industry multipliers and instant
+                                    cashouts.</p>
+                                <div class="sw-hero-btns">
+                                    <button class="btn-hero-p">Bet Live</button>
+                                    <button class="btn-hero-s">Matches</button>
+                                </div>
+                            </div>
+                            <img src="img/welcome_bonus_woman.png" class="sw-hero-img" alt="Live Dealer" />
+                        </div>
+                        <!-- Slide 6: Original Games (Duplicate) -->
+                        
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+            </section>
+
+            <!-- Mobile Hero -->
+            <section class="sw-hero d-block d-lg-none">
+                <div class="swiper hero-swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="img/mb1.png" class="w-100" alt="Welcome Bonus" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="img/mb2.png" class="w-100" alt="Live Sportsbook" />
+                        </div>
+                         <div class="swiper-slide">
+                            <img src="img/mb3.png" class="w-100" alt="Live Sportsbook" />
+                        </div>
+
+                         <div class="swiper-slide">
+                            <img src="img/mb4.png" class="w-100" alt="Live Sportsbook" />
+                        </div>
+                         <div class="swiper-slide">
+                            <img src="img/mb5.png" class="w-100" alt="Live Sportsbook" />
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+            </section>
+
+
+            <!-- 2. PROVIDER / GAME TICKER ribbon (Quick categories filters) -->
+            <section class="sw-section">
+                <div class="sw-ticker-bar">
+                    <div class="sw-ticker-cats">
+                        <button class="sw-ticker-cat active">🎰 All Slots</button>
+                        <button class="sw-ticker-cat">📡 Live Casino</button>
+                        <button class="sw-ticker-cat">🚀 Crash Originals</button>
+                        <button class="sw-ticker-cat">🎡 Table Games</button>
+                        <button class="sw-ticker-cat">🎱 Bingo &amp; TV</button>
+                        <button class="sw-ticker-cat">❤️ Favorites</button>
+                    </div>
+                    <div class="sw-ticker-btns">
+                        <button class="btn-sw-login">Login</button>
+                        <button class="btn-sw-signup">Register</button>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <!-- 3. CASINO TYPE SELECTION -->
+            <section class="sw-section">
+                <div class="sw-type-sub">
+                    <div class="sw-type-sub-card"><span>⚡</span><div class="sw-cat-label">Instant</div></div>
+                    <div class="sw-type-sub-card"><span>🎰</span><div class="sw-cat-label">Slot</div></div>
+                    <div class="sw-type-sub-card"><span>🎡</span><div class="sw-cat-label">Roulette</div></div>
+                    <div class="sw-type-sub-card"><span>📺</span><div class="sw-cat-label">TV Games</div></div>
+                    <div class="sw-type-sub-card"><span>🎱</span><div class="sw-cat-label">Bingo</div></div>
+                </div>
+            </section>
+
+            <section class="sw-section">
+                <div class="sw-section-header">
+                    <h2 class="sw-section-title">⚽ Live Match Odds</h2>
+                    <a href="#" class="sw-see-all">Sportsbook →</a>
+                </div>
+                <div class="row g-3">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="sw-event-card">
+                            <div class="sw-event-hdr">
+                                <span>🏆 Premier League</span>
+                                <div class="sw-live-badge"><span>●</span> LIVE</div>
+                            </div>
+                            <div class="sw-event-teams">
+                                <div class="sw-event-team">
+                                    <span>Manchester City</span>
+                                    <span class="sw-event-score">2</span>
+                                </div>
+                                <div class="sw-event-team">
+                                    <span>Chelsea FC</span>
+                                    <span class="sw-event-score">1</span>
+                                </div>
+                            </div>
+                            <div class="sw-odds-row">
+                                <div class="sw-odds-btn">
+                                    <span class="sw-odds-label">1</span>
+                                    <span class="sw-odds-val">1.45</span>
+                                </div>
+                                <div class="sw-odds-btn">
+                                    <span class="sw-odds-label">X</span>
+                                    <span class="sw-odds-val">3.80</span>
+                                </div>
+                                <div class="sw-odds-btn">
+                                    <span class="sw-odds-label">2</span>
+                                    <span class="sw-odds-val">5.20</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="sw-event-card">
+                            <div class="sw-event-hdr">
+                                <span>🏆 La Liga</span>
+                                <div class="sw-live-badge"><span>●</span> LIVE</div>
+                            </div>
+                            <div class="sw-event-teams">
+                                <div class="sw-event-team">
+                                    <span>Real Madrid</span>
+                                    <span class="sw-event-score">3</span>
+                                </div>
+                                <div class="sw-event-team">
+                                    <span>FC Barcelona</span>
+                                    <span class="sw-event-score">3</span>
+                                </div>
+                            </div>
+                            <div class="sw-odds-row">
+                                <div class="sw-odds-btn">
+                                    <span class="sw-odds-label">1</span>
+                                    <span class="sw-odds-val">2.10</span>
+                                </div>
+                                <div class="sw-odds-btn">
+                                    <span class="sw-odds-label">X</span>
+                                    <span class="sw-odds-val">2.90</span>
+                                </div>
+                                <div class="sw-odds-btn">
+                                    <span class="sw-odds-label">2</span>
+                                    <span class="sw-odds-val">2.80</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 d-md-none d-lg-block">
+                        <div class="sw-event-card">
+                            <div class="sw-event-hdr">
+                                <span>🏆 Champions League</span>
+                                <div class="sw-live-badge"><span>●</span> LIVE</div>
+                            </div>
+                            <div class="sw-event-teams">
+                                <div class="sw-event-team">
+                                    <span>Bayern Munich</span>
+                                    <span class="sw-event-score">0</span>
+                                </div>
+                                <div class="sw-event-team">
+                                    <span>Arsenal FC</span>
+                                    <span class="sw-event-score">0</span>
+                                </div>
+                            </div>
+                            <div class="sw-odds-row">
+                                <div class="sw-odds-btn">
+                                    <span class="sw-odds-label">1</span>
+                                    <span class="sw-odds-val">1.95</span>
+                                </div>
+                                <div class="sw-odds-btn">
+                                    <span class="sw-odds-label">X</span>
+                                    <span class="sw-odds-val">3.40</span>
+                                </div>
+                                <div class="sw-odds-btn">
+                                    <span class="sw-odds-label">2</span>
+                                    <span class="sw-odds-val">3.20</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. HOT GAMES (SWIPER) -->
+            <section class="sw-section">
+                <div class="sw-section-header">
+                    <h2 class="sw-section-title">🔥 Hot Games</h2>
+                    <div class="sw-nav-arrows">
+                        <button class="sw-nav-arrow btn-hot-prev" aria-label="Previous">◀</button>
+                        <button class="sw-nav-arrow btn-hot-next" aria-label="Next">▶</button>
+                    </div>
+                </div>
+                <div class="sw-ticker-bar swiper hot-swiper">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1: Aviator -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/game_aviator.png" alt="Aviator" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                    <span class="sw-slot-badge badge-hot">HOT</span>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Aviator</div>
+                                    <div class="sw-slot-prov">Spribe</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 2: Mines -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/game_mines.png" alt="Mines" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                    <span class="sw-slot-badge badge-hot">HOT</span>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Mines</div>
+                                    <div class="sw-slot-prov">Originals</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 3: Sweet Bonanza -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_sweet_bonanza.png" alt="Sweet Bonanza" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Sweet Bonanza</div>
+                                    <div class="sw-slot-prov">Pragmatic Play</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 4: Gates of Olympus -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_olympus.png" alt="Gates of Olympus" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Gates of Olympus</div>
+                                    <div class="sw-slot-prov">Pragmatic Play</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 5: Sugar Rush -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_sugar_rush.png" alt="Sugar Rush" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Sugar Rush</div>
+                                    <div class="sw-slot-prov">Pragmatic Play</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 6: Aztec Gold -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_aztec.png" alt="Aztec Gold" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Aztec Gold</div>
+                                    <div class="sw-slot-prov">BGaming</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- DUPLICATES FOR SMOOTH LOOP -->
+                        <!-- Slide 7: Aviator -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/game_aviator.png" alt="Aviator" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                    <span class="sw-slot-badge badge-hot">HOT</span>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Aviator</div>
+                                    <div class="sw-slot-prov">Spribe</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 8: Mines -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/game_mines.png" alt="Mines" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                    <span class="sw-slot-badge badge-hot">HOT</span>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Mines</div>
+                                    <div class="sw-slot-prov">Originals</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 9: Sweet Bonanza -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_sweet_bonanza.png" alt="Sweet Bonanza" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Sweet Bonanza</div>
+                                    <div class="sw-slot-prov">Pragmatic Play</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 10: Gates of Olympus -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_olympus.png" alt="Gates of Olympus" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Gates of Olympus</div>
+                                    <div class="sw-slot-prov">Pragmatic Play</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 11: Sugar Rush -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_sugar_rush.png" alt="Sugar Rush" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Sugar Rush</div>
+                                    <div class="sw-slot-prov">Pragmatic Play</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 12: Aztec Gold -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_aztec.png" alt="Aztec Gold" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Aztec Gold</div>
+                                    <div class="sw-slot-prov">BGaming</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. SLOT GAMES SWIPER SECTION (Autoplay Loop) -->
+            <section class="sw-section">
+                <div class="sw-section-header">
+                    <h2 class="sw-section-title">🎰 Popular Slot Games</h2>
+                    <div class="sw-nav-arrows">
+                        <button class="sw-nav-arrow btn-slots-prev" aria-label="Previous">◀</button>
+                        <button class="sw-nav-arrow btn-slots-next" aria-label="Next">▶</button>
+                    </div>
+                </div>
+                <div class="sw-ticker-bar swiper slots-swiper">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_sweet_bonanza.png" alt="Sweet Bonanza" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                    <span class="sw-slot-badge badge-hot">HOT</span>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Sweet Bonanza</div>
+                                    <div class="sw-slot-prov">Pragmatic Play</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_olympus.png" alt="Gates of Olympus" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                    <span class="sw-slot-badge badge-top">TOP</span>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Gates of Olympus</div>
+                                    <div class="sw-slot-prov">Pragmatic Play</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_sugar_rush.png" alt="Sugar Rush" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                    <span class="sw-slot-badge badge-new">NEW</span>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Sugar Rush</div>
+                                    <div class="sw-slot-prov">Pragmatic Play</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 4 -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_aztec.png" alt="Aztec Gold" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Aztec Gold</div>
+                                    <div class="sw-slot-prov">BGaming</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 5 -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_dragon.png" alt="Dragon's Fire" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Dragon's Fire</div>
+                                    <div class="sw-slot-prov">Red Tiger</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- DUPLICATES FOR SMOOTH LOOP -->
+                        <!-- Slide 6 -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_sweet_bonanza.png" alt="Sweet Bonanza" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                    <span class="sw-slot-badge badge-hot">HOT</span>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Sweet Bonanza</div>
+                                    <div class="sw-slot-prov">Pragmatic Play</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 7 -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_olympus.png" alt="Gates of Olympus" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                    <span class="sw-slot-badge badge-top">TOP</span>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Gates of Olympus</div>
+                                    <div class="sw-slot-prov">Pragmatic Play</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 8 -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_sugar_rush.png" alt="Sugar Rush" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                    <span class="sw-slot-badge badge-new">NEW</span>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Sugar Rush</div>
+                                    <div class="sw-slot-prov">Pragmatic Play</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 9 -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_aztec.png" alt="Aztec Gold" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Aztec Gold</div>
+                                    <div class="sw-slot-prov">BGaming</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 10 -->
+                        <div class="swiper-slide">
+                            <div class="sw-slot-card">
+                                <div class="sw-slot-img-wrap">
+                                    <img src="img/slot_dragon.png" alt="Dragon's Fire" />
+                                    <div class="sw-slot-overlay">
+                                        <button class="btn-play-now">▶ PLAY</button>
+                                    </div>
+                                </div>
+                                <div class="sw-slot-info">
+                                    <div class="sw-slot-name">Dragon's Fire</div>
+                                    <div class="sw-slot-prov">Red Tiger</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- 8. TOP TRENDS -->
+            <section class="sw-section">
+                <div class="sw-section-header">
+                    <h2 class="sw-section-title">📈 Top Trends</h2>
+                </div>
+                <div class="row g-3">
+                    <div class="col-12 col-md-4">
+                        <div class="sw-event-card h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <span class="badge bg-danger mb-2">🔥 Trending #1</span>
+                                <h4 class="fw-bold fs-6">Aviator Crash Boom</h4>
+                                <p class="small text-white-50">Massive multiplier hit 12,450x payout on Spribe Aviator today.</p>
+                            </div>
+                            <a href="#" class="sw-see-all">Bet Crash Now →</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="sw-event-card h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <span class="badge bg-warning text-dark mb-2">💎 Giga Jackpot</span>
+                                <h4 class="fw-bold fs-6">Mega Drops Active</h4>
+                                <p class="small text-white-50">Over $1,200,000 in weekly drop rewards are active right now on Slots.</p>
+                            </div>
+                            <a href="#" class="sw-see-all" style="color: var(--gold);">Spin &amp; Claim →</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="sw-event-card h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <span class="badge bg-success mb-2">🚀 Faster Deposit</span>
+                                <h4 class="fw-bold fs-6">Solana Supernetwork</h4>
+                                <p class="small text-white-50">Crypto deposits are processed instantly with 0 fees using SOL wallet.</p>
+                            </div>
+                            <a href="#" class="sw-see-all">Deposit Cryptos →</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 9. PROVIDER FILTERING -->
+            <section class="sw-section">
+                <div class="sw-section-header">
+                    <h2 class="sw-section-title">🤝 Top Providers</h2>
+                </div>
+                <div class="row row-cols-2 row-cols-md-4 row-cols-lg-6 g-2">
+                    <div class="col">
+                        <div class="sw-provider-card">PRAGMATIC PLAY</div>
+                    </div>
+                    <div class="col">
+                        <div class="sw-provider-card">EVOLUTION</div>
+                    </div>
+                    <div class="col">
+                        <div class="sw-provider-card">SPRIBE</div>
+                    </div>
+                    <div class="col">
+                        <div class="sw-provider-card">BGAMING</div>
+                    </div>
+                    <div class="col">
+                        <div class="sw-provider-card">NETENT</div>
+                    </div>
+                    <div class="col">
+                        <div class="sw-provider-card">HACKSAW</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 10. LATEST ACTIVITY / BETS TICKER -->
+            <section class="sw-section">
+                <div class="sw-section-header">
+                    <h2 class="sw-section-title">📊 Platform Activity</h2>
+                    <div class="live-dot-wrap">
+                        <span class="live-dot"></span> LIVE
+                    </div>
+                </div>
+                <div class="sw-hl-wrap">
+                    <div class="sw-hl-tabs">
+                        <button class="sw-hl-tab active" id="act-tab-bets">Latest Bets</button>
+                        <button class="sw-hl-tab" id="act-tab-winners">Top Winners</button>
+                    </div>
+                    <table class="sw-hl-table" aria-label="Platform Activity Data">
+                        <thead>
+                            <tr>
+                                <th>Player</th>
+                                <th>Game</th>
+                                <th>Bet Amount</th>
+                                <th>Multiplier</th>
+                                <th>Profit</th>
+                            </tr>
+                        </thead>
+                        <tbody id="activity-tbody">
+                            <!-- Dynamic Row updates via main.js -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- PROMOTIONAL CARDS -->
+            <section class="sw-section" id="promo-section">
+                <div class="sw-section-header">
+                    <h2 class="sw-section-title">🎁 Promotions</h2>
+                    <a href="#" class="sw-see-all green-link" id="see-all-promos">All Offers →</a>
+                </div>
+                <div class="promo-grid" id="promo-grid">
+
+                    <!-- CARD 1: Free Coins Countdown -->
+                    <div class="promo-card promo-card-coins" id="promo-free-coins" role="button" tabindex="0"
+                        aria-label="Free Coins Promotion">
+                        <img src="img/floating_coins.png" class="promo-bg-img" alt="" aria-hidden="true" />
+                        <div class="promo-content">
+                            <div class="promo-tag tag-green">🪙 DAILY REWARD</div>
+                            <div class="promo-title">FREE COINS<br><span class="accent">EVERY 24 HOURS!</span></div>
+                            <div class="promo-subtitle">No deposit needed. Login daily and claim!</div>
+                            <div class="countdown-wrap" aria-label="Time until next reward">
+                                <div class="cd-block">
+                                    <div class="cd-num" id="cd-h">00</div>
+                                    <div class="cd-label">HRS</div>
+                                </div>
+                                <div class="cd-block">
+                                    <div class="cd-num" id="cd-m">00</div>
+                                    <div class="cd-label">MIN</div>
+                                </div>
+                                <div class="cd-block">
+                                    <div class="cd-num" id="cd-s">00</div>
+                                    <div class="cd-label">SEC</div>
+                                </div>
+                            </div>
+                            <button class="btn-promo btn-promo-green" id="btn-claim-coins">Claim Free Coins</button>
+                        </div>
+                    </div>
+
+                    <!-- CARD 2: VIP Club -->
+                    <div class="promo-card promo-card-vip" id="promo-vip-club" role="button" tabindex="0"
+                        aria-label="VIP Club Promotion">
+                        <img src="img/vip_woman.png" class="promo-bg-img" alt="VIP Club Woman" />
+                        <div class="promo-content">
+                            <div class="promo-tag tag-gold">👑 EXCLUSIVE</div>
+                            <div class="promo-title">VIP CLUB</div>
+                            <div class="promo-subtitle">Exclusive perks, higher limits &amp; personal manager</div>
+                            <button class="btn-promo btn-promo-gold" id="btn-join-vip">Join VIP Club</button>
+                        </div>
+                    </div>
+
+                    <!-- CARD 3: Welcome Bonus -->
+                    <div class="promo-card promo-card-bonus" id="promo-welcome-bonus" role="button" tabindex="0"
+                        aria-label="Welcome Bonus Promotion">
+                        <img src="img/welcome_bonus_woman.png" class="promo-bg-img" alt="Welcome Bonus" />
+                        <div class="promo-content">
+                            <div class="promo-tag tag-purple">🎊 WELCOME</div>
+                            <div class="promo-title">
+                                WELCOME BONUS<br>
+                                <span class="big">$5000</span>
+                            </div>
+                            <div class="promo-subtitle">+200 free spins on your first 4 deposits</div>
+                            <button class="btn-promo btn-promo-purple" id="btn-claim-welcome">Claim Bonus</button>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- 12. LOYALTY PROGRAM -->
+            <section class="sw-section">
+                <div class="sw-section-header">
+                    <h2 class="sw-section-title">👑 Loyalty &amp; Rewards</h2>
+                </div>
+                <div class="row g-3">
+                    <div class="col-12 col-md-4">
+                        <div class="sw-loyalty-card">
+                            <div class="sw-loyalty-icon">🏆</div>
+                            <h4 class="sw-loyalty-title">Exclusive Tournaments</h4>
+                            <p class="sw-loyalty-desc">Compete with friends in weekly slot and table races to share
+                                massive prize pools.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="sw-loyalty-card">
+                            <div class="sw-loyalty-icon">💎</div>
+                            <h4 class="sw-loyalty-title">Loyalty Model</h4>
+                            <p class="sw-loyalty-desc">Earn points for every coin bet and exchange them for bonuses or
+                                high-value gifts.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="sw-loyalty-card">
+                            <div class="sw-loyalty-icon">📈</div>
+                            <h4 class="sw-loyalty-title">Leveling Scheme</h4>
+                            <p class="sw-loyalty-desc">Level up from Bronze to Obsidian to unlock personal hosting,
+                                faster withdrawals, and premium gifts.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <!-- 14. PAYMENT & SECURITY BADGES -->
+            <section class="sw-section">
+                <div class="sw-badges-bar">
+                    <div class="sw-badge-pill">₿ Bitcoin</div>
+                    <div class="sw-badge-pill">♦ Ethereum</div>
+                    <div class="sw-badge-pill">₮ Tether (USDT)</div>
+                    <div class="sw-badge-pill">◎ Solana</div>
+                    <div class="sw-badge-pill">🔒 SSL Secured</div>
+                    <div class="sw-badge-pill">🛡️ Provably Fair</div>
+                    <div class="sw-badge-pill">🔞 18+</div>
+                </div>
+            </section>
+
+            <!-- ============================================================
+      FOOTER
+    ============================================================ -->
+            <footer class="sw-footer" id="footer">
+
+                <!-- Footer Partner Bar (Swiper Slider Ticker) -->
+                <div class="sw-footer-partner-slider">
+                    <div class="swiper partner-swiper">
+                        <div class="swiper-wrapper">
+                            <!-- Partner 1 -->
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">PRAGMATIC PLAY</div>
+                            </div>
+                            <!-- Partner 2 -->
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">EVOLUTION</div>
+                            </div>
+                            <!-- Partner 3 -->
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">SPRIBE</div>
+                            </div>
+                            <!-- Partner 4 -->
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">BGAMING</div>
+                            </div>
+                            <!-- Partner 5 -->
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">NETENT</div>
+                            </div>
+                            <!-- Partner 6 -->
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">HACKSAW</div>
+                            </div>
+                            <!-- Partner 7 -->
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">EZUGI</div>
+                            </div>
+                            <!-- Partner 8 -->
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">PLAYTECH</div>
+                            </div>
+                            <!-- Duplicates for looping -->
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">PRAGMATIC PLAY</div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">EVOLUTION</div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">SPRIBE</div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">BGAMING</div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">NETENT</div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">HACKSAW</div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">EZUGI</div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="sw-partner-item">PLAYTECH</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sw-footer-divider"></div>
+
+                <!-- Footer Brand Block -->
+                <div class="sw-footer-brand-block">
+                    <div class="row align-items-center g-4">
+                        <div class="col-12 col-md-4 text-center text-md-start">
+                            <div class="sw-footer-logo mb-2">🎰 SPINWIN</div>
+                            <div class="sw-footer-socials">
+                                <a href="#" aria-label="Telegram" class="sw-social-icon">✈️ Telegram</a>
+                                <a href="#" aria-label="Twitter" class="sw-social-icon">𝕏 Twitter</a>
+                                <a href="#" aria-label="Discord" class="sw-social-icon">💬 Discord</a>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-8">
+                            <p class="sw-footer-disc-text mb-0">
+                                SpinWin is licensed and regulated. Play responsibly. 18+ only.
+                                Gambling can be addictive. Underage gambling is an offense. SpinWin employs advanced
+                                encryption standards to ensure safe transaction pipelines. All game outcomes are
+                                Provably Fair, utilizing cryptographically secure hash verification.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sw-footer-bottom">
+                    <div class="sw-footer-links">
+                        <a href="#">About Us</a>
+                        <a href="#">Responsible Gaming</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms &amp; Conditions</a>
+                        <a href="#">Support</a>
+                    </div>
+                    <p class="sw-footer-copy">© 2026 SpinWin Casino. All rights reserved.</p>
+                </div>
+            </footer>
+
+        </main>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Swiper JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Custom Main JS -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
